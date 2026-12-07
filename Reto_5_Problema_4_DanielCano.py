@@ -1,4 +1,8 @@
 """
+Nombre del estudiante: Daniel Ricardo Cano Fagua
+Grupo: 213022_481
+Programa: Ingeniería de Telecomunicaciones
+Código Fuente: autoría propia
 Fase 5 - Evaluación Final POA
 Problema 4: Videoteca digital - Conteo de títulos por popularidad y actualidad.
 Formato de cada fila: [Título, Año de lanzamiento, Calificación (1 a 10), Género]
